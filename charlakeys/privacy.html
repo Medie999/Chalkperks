@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CharlaKeys Privacy Policy</title>
+  <link rel="icon" href="/favicon.ico">
+  <meta property="og:title" content="CharlaKeys">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+:root {
+  --bg: #ffffff;
+  --surface: #f5f7f7;
+  --text: #161c1b;
+  --muted: #4b5856;
+  --accent: #1b6f63;
+  --border: #dfe6e4;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111514;
+    --surface: #1a2120;
+    --text: #ecf1f0;
+    --muted: #a6b4b1;
+    --accent: #4ec4b2;
+    --border: #2a3533;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+header {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px 20px;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--text);
+  text-decoration: none;
+}
+.links {
+  display: flex;
+  gap: 16px;
+  font-size: 0.95rem;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { padding: 28px 20px 56px; max-width: 720px; margin: 0 auto; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 1.25rem; margin: 32px 0 10px; }
+h3 { font-size: 1.02rem; margin: 20px 0 6px; }
+p, li { color: var(--text); }
+.lead { color: var(--muted); font-size: 1.05rem; margin-top: 0; }
+.meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 18px 0;
+}
+ol, ul { padding-left: 22px; }
+li { margin-bottom: 8px; }
+footer {
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="/">CharlaKeys</a>
+        <div class="links">
+          <a href="/">Support</a>
+          <a href="/privacy.html">Privacy Policy</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: December 28, 2026 &middot; Developer: Christopher Lopez</p>
+
+    <div class="card">
+      <strong>Short version:</strong> CharlaKeys does not collect your data, does not run developer servers, and never logs what you type. Translation text is only sent when you turn on AI consent and tap a translate button, and it goes straight from your device to the AI provider you chose, using your own API key.
+    </div>
+
+    <h2>1. No developer servers, accounts, or tracking</h2>
+    <p>CharlaKeys has no user accounts, no developer backend, no analytics, no advertising, and no third-party tracking SDKs. The developer does not receive your keystrokes, messages, presets, API keys, or usage data.</p>
+
+    <h2>2. What stays on your device</h2>
+    <ul>
+      <li><strong>Typing and swipe typing:</strong> Regular typing, accents, and English/Spanish swipe typing run entirely on your device. Nothing is sent anywhere while you type.</li>
+      <li><strong>Your API key:</strong> If you add an API key for Google Gemini, xAI, or OpenAI, it is stored locally in the iOS Keychain on your device.</li>
+      <li><strong>Settings and presets:</strong> Your saved presets, theme choice, swipe toggle, and AI consent choice are stored locally on your device.</li>
+      <li><strong>Offline sample translations:</strong> Built-in offline sample phrases run on your device without an internet connection.</li>
+    </ul>
+
+    <h2>3. When text is sent for AI translation</h2>
+    <p>AI translation is off until you turn on AI consent in the CharlaKeys app (or inside the keyboard's key panel) and add your own API key. Even when AI consent is on, nothing is sent while you type.</p>
+    <p>Text is sent only when you tap <strong>EN &rarr; ES</strong>, <strong>ES &rarr; EN</strong>, or <strong>Paste &rarr; Translate</strong>. When you do, CharlaKeys sends only the draft text you chose to translate (your selected text, or the text just before the cursor), along with the translation direction and your T&uacute;/Usted choice, over HTTPS directly from your device to the AI provider you configured:</p>
+    <ul>
+      <li><strong>Google Gemini</strong> (generativelanguage.googleapis.com)</li>
+      <li><strong>xAI</strong> (api.x.ai)</li>
+      <li><strong>OpenAI</strong> (api.openai.com)</li>
+    </ul>
+    <p>Your chosen AI provider handles that request under its own privacy policy and terms of service.</p>
+
+    <h2>4. Why the keyboard asks for Allow Full Access</h2>
+    <p>iOS requires <strong>Allow Full Access</strong> for a custom keyboard to make network requests or read the system clipboard. CharlaKeys uses Full Access only for:</p>
+    <ul>
+      <li>Sending the text you choose to translate to your configured AI provider.</li>
+      <li>Reading and writing the clipboard when you tap <strong>Cut</strong>, <strong>Copy</strong>, <strong>Paste</strong>, <strong>Paste &rarr; Translate</strong>, or <strong>Paste Key</strong>.</li>
+    </ul>
+    <p>You can use CharlaKeys without Allow Full Access. Typing, the &Ntilde; key, accents, swipe typing, presets, and themes all work with Full Access off.</p>
+
+    <h2>5. Clipboard access</h2>
+    <p>CharlaKeys only reads or writes the clipboard when you tap a clipboard button (Paste, Cut, Copy, Paste &rarr; Translate, or Paste Key). It does not monitor or read your clipboard in the background.</p>
+
+    <h2>6. Children's privacy</h2>
+    <p>CharlaKeys does not collect personal information from anyone, including children.</p>
+
+    <h2>7. Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions about privacy? Email Christopher Lopez at <a href="mailto:medie999@gmail.com">medie999@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      &copy; 2026 Christopher Lopez &middot; <a href="/">CharlaKeys Support</a>
+    </div>
+  </footer>
+</body>
+</html>
